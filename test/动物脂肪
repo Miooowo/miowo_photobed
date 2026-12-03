@@ -1,0 +1,857 @@
+<link rel="stylesheet" href="https://staticwiki.biligame.com/resources/bili/css/bootstrap.min.css?version=76"/>
+<link rel="stylesheet" href="https://staticwiki.biligame.com/resources/bili/css/rank-buddle.css?version=76"/>
+<meta http-equiv="X-UA-Compatible" content="IE=edge"/><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1, user-scalable=no"/><meta name="renderer" content="webkit"/><meta name="format-detection" content="telephone=no"/><meta name="format-detection" content="email=no"/><meta name="full-screen" content="yes"/><meta name="x5-fullscreen" content="true"/><meta name="apple-touch-fullscreen" content="yes"/><meta name="apple-mobile-web-app-capable" content="yes"/><meta name="apple-mobile-web-app-status-bar-style" content="blank-translucent"/><meta http-equiv="Cache-Control" content="no-siteapp"/><meta itemprop="name" content="动物脂肪 - 深空当铺（Probably Stolen）攻略 - BWIKI"/>
+<meta itemprop="image" content="https://patchwiki.biligame.com/images/sssj/5/50/4hsasrwq5dvuakdzsi1ga8b9zcm5e9x.jpg"/>
+<link rel="stylesheet" href="https://staticwiki.biligame.com/resources/bili/css/vector.css?version=76"/>
+<link rel="stylesheet" href="https://staticwiki.biligame.com/resources/bili/css/styles.css?version=76"/>
+<link rel="stylesheet" href="https://staticwiki.biligame.com/resources/bili/css/toapp-buddle.css?version=76"/>
+<link rel="stylesheet" href="https://staticwiki.biligame.com/resources/bili/css/pluginsCommon-buddle.css?version=76"/>
+<script>if(typeof Promise === "undefined"){
+                (function() {
+			        var hm = document.createElement("script");
+			        hm.src = "//static.biligame.net/lib/promise-polyfill/8.0.0/polyfill.min.js?version=76";
+			        var s = document.getElementsByTagName("script")[0];
+			        s.parentNode.insertBefore(hm, s);
+			        })();}
+			         </script>
+<!DOCTYPE html>
+<html class="client-nojs" lang="zh-Hans-CN" dir="ltr">
+<head>
+<meta charset="UTF-8"/>
+<meta name="gameId" content="0"/>
+<title>动物脂肪 - 深空当铺（Probably Stolen）攻略 - BWIKI</title>
+<script>document.documentElement.className="client-js";RLCONF={"wgBreakFrames":!1,"wgSeparatorTransformTable":["",""],"wgDigitTransformTable":["",""],"wgDefaultDateFormat":"zh","wgMonthNames":["","1月","2月","3月","4月","5月","6月","7月","8月","9月","10月","11月","12月"],"wgRequestId":"cfc530414649c774327e5822","wgCSPNonce":!1,"wgGameName":"probablystolen","wgCanonicalNamespace":"","wgCanonicalSpecialPageName":!1,"wgNamespaceNumber":0,"wgPageName":"动物脂肪","wgTitle":"动物脂肪","wgCurRevisionId":10498,"wgRevisionId":10498,"wgArticleId":1587,"wgIsArticle":!0,"wgIsRedirect":!1,"wgAction":"view","wgUserName":null,"wgUserGroups":["*"],"wgCategories":["Pages using DynamicPageList parser function","施工中","物品","食物"],"wgPageContentLanguage":"zh-cn","wgPageContentModel":"wikitext","wgRelevantPageName":"动物脂肪","wgRelevantArticleId":1587,"wgSubjectOid":0,"wgSubjectType":0,"wgIsProbablyEditable":!1,"wgRelevantPageIsProbablyEditable":!1,
+"wgRestrictionEdit":[],"wgRestrictionMove":[],"wgMFDisplayWikibaseDescriptions":{"search":!1,"nearby":!1,"watchlist":!1,"tagline":!1},"wgMediaViewerOnClick":!0,"wgMediaViewerEnabledByDefault":!0,"wgPageFormsTargetName":null,"wgPageFormsAutocompleteValues":[],"wgPageFormsAutocompleteOnAllChars":!1,"wgPageFormsFieldProperties":[],"wgPageFormsCargoFields":[],"wgPageFormsDependentFields":[],"wgPageFormsCalendarValues":[],"wgPageFormsCalendarParams":[],"wgPageFormsCalendarHTML":null,"wgPageFormsGridValues":[],"wgPageFormsGridParams":[],"wgPageFormsContLangYes":null,"wgPageFormsContLangNo":null,"wgPageFormsContLangMonths":[],"wgPageFormsHeightForMinimizingInstances":800,"wgPageFormsShowOnSelect":[],"wgPageFormsScriptPath":"https://staticwiki.biligame.com/extensions/PageForms","edgValues":null,"wgPageFormsEDSettings":null,"wgAmericanDates":!1,"srfFilteredConfig":null,"wgSmjUseCdn":!0,"wgSmjUseChem":!0,"wgSmjDisplayMath":[],"wgSmjExtraInlineMath":[],"wgSmjScale":1,
+"wgSmjEnableMenu":!0,"wgSmjDisplayAlign":"left","userInfoUrl":"https://api.biligame.com/user/info","wgFlowThreadConfig":{"Avatar":"https://www.gravatar.com/avatar/00000000000000000000000000000000?d=mm\u0026f=y","AnonymousAvatar":"https://static.hdslb.com/images/akari.jpg","CantPostNotice":"请先\u0026lt;button class=\"goQuickLogin\"\u0026gt;登陆\u0026lt;/button\u0026gt;后发表评论( · ω · )"}};RLSTATE={"site.styles":"ready","noscript":"ready","user.styles":"ready","user":"ready","user.options":"loading","skins.vector.styles.legacy":"ready","jquery.makeCollapsible.styles":"ready","ext.MobileDetect.nomobile":"ready","ext.srf.styles":"ready","ext.smw.style":"ready","ext.smw.tooltip.styles":"ready"};RLPAGEMODULES=["ext.smw.style","ext.smw.tooltips","site","mediawiki.page.ready","jquery.makeCollapsible","skins.vector.legacy.js","ext.gadget.HoverToc","ext.gadget.FontAwesome","mmv.head","mmv.bootstrap.autostart","ext.flowthread","ext.moderation.notify",
+"ext.moderation.notify.desktop"];</script>
+<script>(RLQ=window.RLQ||[]).push(function(){mw.loader.implement("user.options@1hzgi",function($,jQuery,require,module){/*@nomin*/mw.user.tokens.set({"patrolToken":"+\\","watchToken":"+\\","csrfToken":"+\\"});mw.user.options.set({"variant":"zh-cn"});
+});});</script>
+<link rel="stylesheet" href="/probablystolen/load.php?lang=zh-cn&amp;modules=ext.MobileDetect.nomobile%7Cjquery.makeCollapsible.styles%7Cskins.vector.styles.legacy&amp;only=styles&amp;skin=vector"/>
+<link rel="stylesheet" href="/probablystolen/load.php?lang=zh-cn&amp;modules=ext.smw.style%7Cext.smw.tooltip.styles&amp;only=styles&amp;skin=vector"/>
+<link rel="stylesheet" href="/probablystolen/load.php?lang=zh-cn&amp;modules=ext.srf.styles&amp;only=styles&amp;skin=vector"/>
+<script async="" src="/probablystolen/load.php?lang=zh-cn&amp;modules=startup&amp;only=scripts&amp;raw=1&amp;skin=vector"></script>
+<style>#mw-indicator-mw-helplink {display:none;}</style>
+<meta name="ResourceLoaderDynamicStyles" content=""/>
+<link rel="stylesheet" href="/probablystolen/load.php?lang=zh-cn&amp;modules=site.styles&amp;only=styles&amp;skin=vector"/>
+<meta name="generator" content="MediaWiki 1.37.0"/>
+<meta name="format-detection" content="telephone=no"/>
+<meta name="description" content="动物脂肪是《深空当铺：可能是偷的》（Probably Stolen）中的食物，基础价值40信用点。一磅板油。价格低廉，通常用于熬制成动物油或给肉汤增添风味。"/>
+<meta name="keywords" content="动物脂肪,食物,深空当铺,深空当铺攻略,深空当铺wiki,深空当铺：可能是偷的,深空当铺：可能是偷得,Probably Stolen,Probably Stolen攻略,Probably Stolen wiki"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<link rel="alternate" type="application/rdf+xml" title="动物脂肪" href="/probablystolen/index.php?title=%E7%89%B9%E6%AE%8A:%E5%AF%BC%E5%87%BARDF/%E5%8A%A8%E7%89%A9%E8%84%82%E8%82%AA&amp;xmlmime=rdf"/>
+<link rel="shortcut icon" href="//static.hdslb.com/images/favicon.ico"/>
+<link rel="search" type="application/opensearchdescription+xml" href="/probablystolen/opensearch_desc.php" title="深空当铺WIKI_BWIKI_哔哩哔哩 (zh-cn)"/>
+<link rel="EditURI" type="application/rsd+xml" href="https://wiki.biligame.com/probablystolen/api.php?action=rsd"/>
+<meta property="og:title" content="动物脂肪 - 深空当铺（Probably Stolen）攻略 - BWIKI"/>
+<meta property="og:site_name" content="深空当铺WIKI_BWIKI_哔哩哔哩"/>
+<meta property="og:url" content="https://wiki.biligame.com/probablystolen/%E5%8A%A8%E7%89%A9%E8%84%82%E8%82%AA"/>
+<meta property="og:description" content="动物脂肪是《深空当铺：可能是偷的》（Probably Stolen）中的食物，基础价值40信用点。一磅板油。价格低廉，通常用于熬制成动物油或给肉汤增添风味。"/>
+<meta property="og:image" content="https://patchwiki.biligame.com/images/probablystolen/7/70/63pawhsqxrykohs9dl8n10m8jndxoq0.png?version=cef79045ba60572915130172c1fb2774"/>
+<meta property="og:image:width" content="288"/>
+<meta property="og:image:height" content="211"/>
+<meta property="og:image:alt" content="乔·王尔德"/>
+<meta property="article:tag" content="动物脂肪,食物,深空当铺,深空当铺攻略,深空当铺wiki,深空当铺：可能是偷的,深空当铺：可能是偷得,Probably Stolen,Probably Stolen攻略,Probably Stolen wiki"/>
+<meta property="article:modified_time" content="2026-11-21T17:44:41Z"/>
+<meta property="article:published_time" content="2026-11-21T17:44:41Z"/>
+<script type="application/ld+json">{"@context":"http:\/\/schema.org","@type":"article","name":"\u52a8\u7269\u8102\u80aa - \u6df1\u7a7a\u5f53\u94fa\uff08Probably Stolen\uff09\u653b\u7565 - BWIKI","headline":"\u52a8\u7269\u8102\u80aa - \u6df1\u7a7a\u5f53\u94fa\uff08Probably Stolen\uff09\u653b\u7565 - BWIKI","mainEntityOfPage":"\u52a8\u7269\u8102\u80aa","identifier":"https:\/\/wiki.biligame.com\/probablystolen\/%E5%8A%A8%E7%89%A9%E8%84%82%E8%82%AA","url":"https:\/\/wiki.biligame.com\/probablystolen\/%E5%8A%A8%E7%89%A9%E8%84%82%E8%82%AA","description":"\u52a8\u7269\u8102\u80aa\u662f\u300a\u6df1\u7a7a\u5f53\u94fa\uff1a\u53ef\u80fd\u662f\u5077\u7684\u300b\uff08Probably Stolen\uff09\u4e2d\u7684\u98df\u7269\uff0c\u57fa\u7840\u4ef7\u503c40\u4fe1\u7528\u70b9\u3002\u4e00\u78c5\u677f\u6cb9\u3002\u4ef7\u683c\u4f4e\u5ec9\uff0c\u901a\u5e38\u7528\u4e8e\u71ac\u5236\u6210\u52a8\u7269\u6cb9\u6216\u7ed9\u8089\u6c64\u589e\u6dfb\u98ce\u5473\u3002","keywords":"\u52a8\u7269\u8102\u80aa,\u98df\u7269,\u6df1\u7a7a\u5f53\u94fa,\u6df1\u7a7a\u5f53\u94fa\u653b\u7565,\u6df1\u7a7a\u5f53\u94fawiki,\u6df1\u7a7a\u5f53\u94fa\uff1a\u53ef\u80fd\u662f\u5077\u7684,\u6df1\u7a7a\u5f53\u94fa\uff1a\u53ef\u80fd\u662f\u5077\u5f97,Probably Stolen,Probably Stolen\u653b\u7565,Probably Stolen wiki","dateModified":"2026-11-21T17:44:41Z","datePublished":"2026-11-21T17:44:41Z","image":{"@type":"ImageObject","url":"https:\/\/patchwiki.biligame.com\/images\/probablystolen\/7\/70\/63pawhsqxrykohs9dl8n10m8jndxoq0.png?version=cef79045ba60572915130172c1fb2774","width":288,"height":211},"author":{"@type":"Organization","name":"\u6df1\u7a7a\u5f53\u94faWIKI_BWIKI_\u54d4\u54e9\u54d4\u54e9","url":"https:\/\/wiki.biligame.com","logo":{"@type":"ImageObject","url":"https:\/\/wiki.biligame.com\/resources\/assets\/wiki.png","caption":"\u6df1\u7a7a\u5f53\u94faWIKI_BWIKI_\u54d4\u54e9\u54d4\u54e9"}},"publisher":{"@type":"Organization","name":"\u6df1\u7a7a\u5f53\u94faWIKI_BWIKI_\u54d4\u54e9\u54d4\u54e9","url":"https:\/\/wiki.biligame.com","logo":{"@type":"ImageObject","url":"https:\/\/wiki.biligame.com\/resources\/assets\/wiki.png","caption":"\u6df1\u7a7a\u5f53\u94faWIKI_BWIKI_\u54d4\u54e9\u54d4\u54e9"}},"potentialAction":{"@type":"SearchAction","target":"https:\/\/wiki.biligame.com\/probablystolen\/index.php?title=%E7%89%B9%E6%AE%8A:Search&search={search_term}","query-input":"required name=search_term"}}</script>
+</head>
+<body class="mediawiki ltr sitedir-ltr mw-hide-empty-elt ns-0 ns-subject page-动物脂肪 rootpage-动物脂肪 skin-vector action-view skin-vector-legacy">
+<div class="visible-md-block visible-lg-block"><div id="biliGameHeader" style="height:50px"></div></div><meta name="spm_prefix" content="555.117"/>
+<script>window.reportMsgObj={}</script>
+<script src="https://staticwiki.biligame.com/resources/bili/js/wiki-report.js?version=76"></script>
+
+
+		        
+        
+<div class="game-bg container">
+            <!--导航-->
+        <div class="wiki-header navbar navbar-default navbar-static-top container">
+            <div class="nav-head">
+                <span id="tocBtn" class="toc-contents"></span>
+                <button type="button" id="navBar" class="navbar-toggle collapsed" data-toggle="collapse"
+                        data-target="#navbar" aria-expanded="false" aria-controls="navbar">
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                </button>
+                <a type="button" onclick="_hmt.push(['_trackEvent', 'message', 'onclick', 'spread', '1']);" href="javascript:void(0);" class="mw-echo-notification-badge-nojs hidden-lg" id="navNote">
+                <svg version="1.1" id="图层_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+                    viewBox="0 0 60 60" style="enable-background:new 0 0 60 60;" xml:space="preserve">
+                    <desc>Created with Sketch.</desc>
+                    <path d="M55.3,43.2L51,35V25c0-10.2-7.3-18.8-17-20.6c0-0.1,0-0.3,0-0.4c0-2.2-1.8-4-4-4s-4,1.8-4,4c0,0.1,0,0.3,0,0.4
+                        C16.3,6.2,9,14.8,9,25v10l-4.3,8.2C4.2,44.1,4,45,4,46c0,3.3,2.7,6,6,6h13.1c0,0.3-0.1,0.7-0.1,1c0,3.9,3.1,7,7,7c3.9,0,7-3.1,7-7
+                        c0-0.3,0-0.7-0.1-1H50c1,0,1.9-0.2,2.8-0.7c1.4-0.8,2.5-2,2.9-3.5C56.2,46.2,56.1,44.6,55.3,43.2z M10,46l5-9.5V25
+                        c0-8.3,6.7-15,15-15c8.3,0,15,6.7,15,15v11.5l5,9.5H10z"/>
+                </svg>
+
+
+                </a>
+                <span class="notice-circle-red"></span>
+
+                <span id="navSearch"  class="visible-xs" value="https://searchwiki.biligame.com/probablystolen/index.php?search=&go=前往">
+                    <svg version="1.1" id="图层_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+                         viewBox="0 0 60 60" style="enable-background:new 0 0 60 60;" xml:space="preserve">
+<desc>Created with Sketch.</desc>
+<path id="path-1_1_" class="st0" d="M43,38.7l15.2,15.2c1.2,1.2,1.2,3.1,0,4.2c-1.2,1.2-3.1,1.2-4.2,0L38.7,43
+	c-4.1,3.2-9.2,5-14.7,5C10.7,48,0,37.3,0,24S10.7,0,24,0s24,10.7,24,24C48,29.5,46.1,34.7,43,38.7z M24,42c9.9,0,18-8.1,18-18
+	S33.9,6,24,6S6,14.1,6,24S14.1,42,24,42z"/>
+</svg>
+                </span>
+                <a class="wiki-logo" href="/probablystolen/%E9%A6%96%E9%A1%B5">
+                    <img class="pic-logo" src="https://patchwiki.biligame.com/resources/assets/images/logo/logo_probablystolen.png?t=2026120316&v=76">
+                </a>
+                <!--<div class="wiki-page-update" >页面数：                                            <span class="count-wrap">(<span class="count-inner count-inner-plus">+</span>)</span>
+                                        </div>-->
+            </div>
+            <!--通知-->
+                                <div id="p-personal" class="personal-notification" style="display:block"  aria-labelledby="p-personal-label">
+                            <li id="pt-notifications-alert" class="mw-list-item active"><a href="javascript:void(0);" onclick="_hmt.push([&#039;_trackEvent&#039;, &#039;message&#039;, &#039;onclick&#039;, &#039;spread&#039;, &#039;1&#039;]);" class="mw-echo-notification-badge-nojs goQuickLogin-notif visible-md-block visible-lg-block" data-counter-num="0" title="您的提醒">我的消息</a></li>                    </div>
+                    
+            <!--关于本站-->
+                                <div class="about-site">
+                        <span class="about-site-title">关于本站</span>
+        <div class="about-site-des">本WIKI于2026年10月10日由<a href="https://space.bilibili.com/2636298" target="_blank">SrCrO4</a>创建</div>                    </div>
+                    
+            <div class="wiki-nav hidden-xs">
+                <div class="row celling-box">
+                    <div class="col-xs-2 celling-logo">
+                        <a class="wiki-logo" href="/probablystolen/%E9%A6%96%E9%A1%B5">
+                            <img class="pic-logo" src="https://patchwiki.biligame.com/resources/assets/images/logo/logo_probablystolen.png?t=2026120316&v=76">
+                        </a>
+                    </div>
+                    <div class="col-xs-10 cell-nav-box"></div>
+                    <div class="menu-box col-xs-8">
+                            <div class="menu-wrap wiki-menu-ul-1  clearfix">
+        
+                <div class="wiki-menu-li-1">
+                    <a href="/probablystolen/%E9%A6%96%E9%A1%B5" class="menu-title"
+                                            >
+                        首页                    </a>
+                    <div class="wiki-menu-ul-2 ">
+                                            </div>
+                </div>
+                
+                <div class="wiki-menu-li-1">
+                    <a href="javascript:;" class="menu-title"
+                                            >
+                        导航                        <span class="caret"></span>
+                                                </a>
+                    <div class="wiki-menu-ul-2 ">
+                                                        <div class="wiki-menu-li-2">
+                                    <a href="javascript:;" class="menu-title"
+                                                                                                                    >
+                                        常用链接<!-- 功能页面合集，建议保留，修改需要编辑权限，路人编辑无法修改 --><span class="caret nav-rotate"></span>                                    </a>
+                                    <div class="wiki-menu-ul-3">            <div class="wiki-menu-li-3">
+                <a  href="/probablystolen/%E6%A8%A1%E6%9D%BF:%E9%A6%96%E9%A1%B5%E8%AF%B4%E6%98%8E" class="menu-title-1"
+                                    >
+                    建站说明<!-- 新手建站必看！ -->                </a>
+            </div>
+                        <div class="wiki-menu-li-3">
+                <a  href="/probablystolen/%E5%88%9B%E5%BB%BA%E6%96%B0%E9%A1%B5%E9%9D%A2" class="menu-title-1"
+                                    >
+                    创建新页面<!-- 格式化页面的创建入口 -->                </a>
+            </div>
+                        <div class="wiki-menu-li-3">
+                <a  href="/probablystolen/%E7%89%B9%E6%AE%8A:%E6%9C%80%E8%BF%91%E6%9B%B4%E6%94%B9" class="menu-title-1"
+                                    >
+                    最近更改<!-- WIKI的近期更新日志 -->                </a>
+            </div>
+                        <div class="wiki-menu-li-3">
+                <a  href="/probablystolen/%E7%89%B9%E6%AE%8A:%E7%89%B9%E6%AE%8A%E9%A1%B5%E9%9D%A2" class="menu-title-1"
+                                    >
+                    特殊页面<!-- WIKI的管理和功能页面合集 -->                </a>
+            </div>
+                        <div class="wiki-menu-li-3">
+                <a  href="/probablystolen/%E7%89%B9%E6%AE%8A:%E6%96%87%E4%BB%B6%E5%88%97%E8%A1%A8" class="menu-title-1"
+                                    >
+                    文件列表<!-- 图片等文件的库，用文件命名储存，同名覆盖 -->                </a>
+            </div>
+                        <div class="wiki-menu-li-3">
+                <a  href="/probablystolen/%E5%88%86%E7%B1%BB:%E6%A8%A1%E6%9D%BF" class="menu-title-1"
+                                    >
+                    常用模板<!-- 已配置的功能模板合集 -->                </a>
+            </div>
+            </div>                                </div>
+                                                                <div class="wiki-menu-li-2">
+                                    <a href="javascript:;" class="menu-title"
+                                                                                                                    >
+                                        管理<span class="caret nav-rotate"></span>                                    </a>
+                                    <div class="wiki-menu-ul-3">            <div class="wiki-menu-li-3">
+                <a  href="/probablystolen/%E7%89%B9%E6%AE%8A:%E7%94%A8%E6%88%B7%E6%9D%83%E9%99%90" class="menu-title-1"
+                                    >
+                    管理用户权限<!-- 行政员能分配权限、管理员可以分配免审权限 -->                </a>
+            </div>
+                        <div class="wiki-menu-li-3">
+                <a  href="/probablystolen/%E7%89%B9%E6%AE%8A:%E7%AE%A1%E7%90%86FlowThread%E8%AF%84%E8%AE%BA" class="menu-title-1"
+                                    >
+                    管理用户评论                </a>
+            </div>
+                        <div class="wiki-menu-li-3">
+                <a  href="/probablystolen/%E7%89%B9%E6%AE%8A:%E7%BB%9F%E8%AE%A1%E4%BF%A1%E6%81%AF" class="menu-title-1"
+                                    >
+                    站点统计信息                </a>
+            </div>
+                        <div class="wiki-menu-li-3">
+                <a  href="/probablystolen/%E7%89%B9%E6%AE%8A:%E8%B4%A1%E7%8C%AE%E5%BE%97%E5%88%86" class="menu-title-1"
+                                    >
+                    用户贡献得分                </a>
+            </div>
+                        <div class="wiki-menu-li-3">
+                <a  href="/probablystolen/%E7%89%B9%E6%AE%8A:%E6%97%A5%E5%BF%97" class="menu-title-1"
+                                    >
+                    Wiki系统日志                </a>
+            </div>
+                        <div class="wiki-menu-li-3">
+                <a  href="/probablystolen/%E7%89%B9%E6%AE%8A:%E7%89%88%E6%9C%AC" class="menu-title-1"
+                                    >
+                    Wiki版本信息                </a>
+            </div>
+                        <div class="wiki-menu-li-3">
+                <a  href="/probablystolen/Api.php" class="menu-title-1"
+                                    >
+                    API文档                </a>
+            </div>
+            </div>                                </div>
+                                                                <div class="wiki-menu-li-2">
+                                    <a href="javascript:;" class="menu-title"
+                                                                                                                    >
+                                        功能<span class="caret nav-rotate"></span>                                    </a>
+                                    <div class="wiki-menu-ul-3">            <div class="wiki-menu-li-3">
+                <a  href="/probablystolen/%E7%89%B9%E6%AE%8A:%E6%9B%BF%E6%8D%A2%E6%96%87%E6%9C%AC" class="menu-title-1"
+                                    >
+                    替换文本                </a>
+            </div>
+                        <div class="wiki-menu-li-3">
+                <a  href="/probablystolen/%E7%89%B9%E6%AE%8A:%E9%87%8D%E5%A4%8D%E6%96%87%E4%BB%B6%E5%88%97%E8%A1%A8" class="menu-title-1"
+                                    >
+                    重复文件列表                </a>
+            </div>
+                        <div class="wiki-menu-li-3">
+                <a  href="/probablystolen/%E7%89%B9%E6%AE%8A:%E5%8F%8C%E9%87%8D%E9%87%8D%E5%AE%9A%E5%90%91" class="menu-title-1"
+                                    >
+                    双重重定向                </a>
+            </div>
+                        <div class="wiki-menu-li-3">
+                <a  href="/probablystolen/%E7%89%B9%E6%AE%8A:%E9%9C%80%E8%A6%81%E7%9A%84%E6%96%87%E4%BB%B6" class="menu-title-1"
+                                    >
+                    需要的文件                </a>
+            </div>
+                        <div class="wiki-menu-li-3">
+                <a  href="/probablystolen/%E7%89%B9%E6%AE%8A:%E9%9C%80%E8%A6%81%E7%9A%84%E9%A1%B5%E9%9D%A2" class="menu-title-1"
+                                    >
+                    需要的页面                </a>
+            </div>
+                        <div class="wiki-menu-li-3">
+                <a  href="/probablystolen/%E7%89%B9%E6%AE%8A:%E9%9C%80%E8%A6%81%E7%9A%84%E6%A8%A1%E6%9D%BF" class="menu-title-1"
+                                    >
+                    需要的模板                </a>
+            </div>
+                        <div class="wiki-menu-li-3">
+                <a  href="/probablystolen/%E7%89%B9%E6%AE%8A:%E9%9A%8F%E6%9C%BA" class="menu-title-1"
+                                    >
+                    跳转随机页面                </a>
+            </div>
+            </div>                                </div>
+                                                                <div class="wiki-menu-li-2">
+                                    <a href="javascript:;" class="menu-title"
+                                                                                                                    >
+                                        配置<span class="caret nav-rotate"></span>                                    </a>
+                                    <div class="wiki-menu-ul-3">            <div class="wiki-menu-li-3">
+                <a  href="/probablystolen/MediaWiki:Sidebar" class="menu-title-1"
+                                    >
+                    配置菜单栏<!-- 即本页面 -->                </a>
+            </div>
+                        <div class="wiki-menu-li-3">
+                <a  href="/probablystolen/MediaWiki:Common.css" class="menu-title-1"
+                                    >
+                    配置全局CSS<!-- 配置WIKI整体样式 -->                </a>
+            </div>
+                        <div class="wiki-menu-li-3">
+                <a  href="/probablystolen/MediaWiki:Common.js" class="menu-title-1"
+                                    >
+                    配置全局JS<!-- 配置WIKI整体样式/功能 -->                </a>
+            </div>
+                        <div class="wiki-menu-li-3">
+                <a  href="/probablystolen/MediaWiki:Sitenotice" class="menu-title-1"
+                                    >
+                    配置整站通告<!-- 配置WIKI导航菜单栏下方的公告 -->                </a>
+            </div>
+                        <div class="wiki-menu-li-3">
+                <a  href="/probablystolen/MediaWiki:Gadgets-definition" class="menu-title-1"
+                                    >
+                    配置小组件<!-- 小组件定义页面 -->                </a>
+            </div>
+            </div>                                </div>
+                                                                <div class="wiki-menu-li-2">
+                                    <a href="https://wiki.biligame.com/wiki/帮助:目录" class="menu-title"
+                                                                                                                    >
+                                        编辑帮助<!-- 更详细的编辑教程，以及各种额外功能 -->                                    </a>
+                                                                    </div>
+                                                                <div class="wiki-menu-li-2">
+                                    <a href="https://wiki.biligame.com/tools" class="menu-title"
+                                                                                                                    >
+                                        社区文档                                    </a>
+                                                                    </div>
+                                                                <div class="wiki-menu-li-2">
+                                    <a href="https://wiki.biligame.com/wiki" class="menu-title"
+                                                                                                                    >
+                                        BWIKI首页                                    </a>
+                                                                    </div>
+                                                    </div>
+                </div>
+                
+                <div class="wiki-menu-li-1">
+                    <a href="javascript:;" class="menu-title"
+                                            >
+                        一级目录                        <span class="caret"></span>
+                                                </a>
+                    <div class="wiki-menu-ul-2 ">
+                                                        <div class="wiki-menu-li-2">
+                                    <a href="javascript:;" class="menu-title"
+                                                                                                                    >
+                                        二级目录无链接<span class="caret nav-rotate"></span>                                    </a>
+                                    <div class="wiki-menu-ul-3">            <div class="wiki-menu-li-3">
+                <a  href="/probablystolen/%E4%B8%89%E7%BA%A7%E7%9B%AE%E5%BD%95%E5%86%85%E5%AE%B9" class="menu-title-1"
+                                    >
+                    三级目录                </a>
+            </div>
+            </div>                                </div>
+                                                                <div class="wiki-menu-li-2">
+                                    <a href="/probablystolen/%E4%BA%8C%E7%BA%A7%E7%9B%AE%E5%BD%95%E5%86%85%E5%AE%B9" class="menu-title"
+                                                                                                                    >
+                                        二级目录                                    </a>
+                                                                    </div>
+                                                    </div>
+                </div>
+                </div>
+        <div class="wiki-hoverbox">
+            <div class="wiki-hoverbox-inner">
+
+            </div>
+        </div>
+                            </div>
+                    <div class="form-box col-xs-4">
+                                            <div class="nav-search-box wiki-search-box">
+                        <form action="https://searchwiki.biligame.com/probablystolen/index.php" id="searchform">
+                            <div id="simpleSearch1">
+                                <input name="search" autocapitalize="sentences" placeholder="本WIKI中搜索" style="text-indent: 10px;" title="搜索深空当铺WIKI_BWIKI_哔哩哔哩[f]" accesskey="f" id="searchInput" class="wiki-search-form"/><button id="searchDelete" class="search-close" type="button" title="删除"></button><input type="submit" name="fulltext" value="搜索" title="搜索含这些文字的页面" id="mw-searchButton" class="searchButton mw-fallbackSearchButton"/><input type="submit" name="go" value="前往" title="若相同标题存在，则直接前往该页面" id="searchButton" class="searchButton"/>                            </div>
+                        </form>
+                    </div>
+                                        </div>
+                </div>
+            </div>
+            <div class="mobile-nav-menu visible-xs">
+                <div class="menutop">
+                    <i class="back-icon mobile-left"></i>
+                    <h2 class="navTop">
+                        <img src="https://patchwiki.biligame.com/resources/assets/images/logo/logo_probablystolen.png?t=2026120316&v=76">
+                    </h2>
+                </div>
+                    <ul class="ul-menu-1">
+                        <li class="li-menu-1">
+                    <a href="/probablystolen/%E9%A6%96%E9%A1%B5" class="menu-title"
+                                            >
+                        首页                        <span class="caret nav-rotate"></span>
+                    </a>
+                                        </li>
+                                <li class="li-menu-1">
+                    <a href="javascript:;" class="menu-title"
+                                            >
+                        导航                        <span class="caret nav-rotate"></span>
+                    </a>
+                                                    <ul class="ul-menu-2 clearfix">
+                                                            <li class="li-menu-2">
+                                    <a href="javascript:;" class="menu-title"
+                                                                                                                    >
+                                        常用链接<!-- 功能页面合集，建议保留，修改需要编辑权限，路人编辑无法修改 --><span class="caret nav-rotate"></span>                                    </a>
+                                    <ul class="ul-menu-3">            <li class="li-menu-3">
+                <a  href="/probablystolen/%E6%A8%A1%E6%9D%BF:%E9%A6%96%E9%A1%B5%E8%AF%B4%E6%98%8E" class="menu-title-1"
+                                    >
+                    建站说明<!-- 新手建站必看！ -->                </a>
+            </li>
+                        <li class="li-menu-3">
+                <a  href="/probablystolen/%E5%88%9B%E5%BB%BA%E6%96%B0%E9%A1%B5%E9%9D%A2" class="menu-title-1"
+                                    >
+                    创建新页面<!-- 格式化页面的创建入口 -->                </a>
+            </li>
+                        <li class="li-menu-3">
+                <a  href="/probablystolen/%E7%89%B9%E6%AE%8A:%E6%9C%80%E8%BF%91%E6%9B%B4%E6%94%B9" class="menu-title-1"
+                                    >
+                    最近更改<!-- WIKI的近期更新日志 -->                </a>
+            </li>
+                        <li class="li-menu-3">
+                <a  href="/probablystolen/%E7%89%B9%E6%AE%8A:%E7%89%B9%E6%AE%8A%E9%A1%B5%E9%9D%A2" class="menu-title-1"
+                                    >
+                    特殊页面<!-- WIKI的管理和功能页面合集 -->                </a>
+            </li>
+                        <li class="li-menu-3">
+                <a  href="/probablystolen/%E7%89%B9%E6%AE%8A:%E6%96%87%E4%BB%B6%E5%88%97%E8%A1%A8" class="menu-title-1"
+                                    >
+                    文件列表<!-- 图片等文件的库，用文件命名储存，同名覆盖 -->                </a>
+            </li>
+                        <li class="li-menu-3">
+                <a  href="/probablystolen/%E5%88%86%E7%B1%BB:%E6%A8%A1%E6%9D%BF" class="menu-title-1"
+                                    >
+                    常用模板<!-- 已配置的功能模板合集 -->                </a>
+            </li>
+            </ul>                                </li>
+                                                            <li class="li-menu-2">
+                                    <a href="javascript:;" class="menu-title"
+                                                                                                                    >
+                                        管理<span class="caret nav-rotate"></span>                                    </a>
+                                    <ul class="ul-menu-3">            <li class="li-menu-3">
+                <a  href="/probablystolen/%E7%89%B9%E6%AE%8A:%E7%94%A8%E6%88%B7%E6%9D%83%E9%99%90" class="menu-title-1"
+                                    >
+                    管理用户权限<!-- 行政员能分配权限、管理员可以分配免审权限 -->                </a>
+            </li>
+                        <li class="li-menu-3">
+                <a  href="/probablystolen/%E7%89%B9%E6%AE%8A:%E7%AE%A1%E7%90%86FlowThread%E8%AF%84%E8%AE%BA" class="menu-title-1"
+                                    >
+                    管理用户评论                </a>
+            </li>
+                        <li class="li-menu-3">
+                <a  href="/probablystolen/%E7%89%B9%E6%AE%8A:%E7%BB%9F%E8%AE%A1%E4%BF%A1%E6%81%AF" class="menu-title-1"
+                                    >
+                    站点统计信息                </a>
+            </li>
+                        <li class="li-menu-3">
+                <a  href="/probablystolen/%E7%89%B9%E6%AE%8A:%E8%B4%A1%E7%8C%AE%E5%BE%97%E5%88%86" class="menu-title-1"
+                                    >
+                    用户贡献得分                </a>
+            </li>
+                        <li class="li-menu-3">
+                <a  href="/probablystolen/%E7%89%B9%E6%AE%8A:%E6%97%A5%E5%BF%97" class="menu-title-1"
+                                    >
+                    Wiki系统日志                </a>
+            </li>
+                        <li class="li-menu-3">
+                <a  href="/probablystolen/%E7%89%B9%E6%AE%8A:%E7%89%88%E6%9C%AC" class="menu-title-1"
+                                    >
+                    Wiki版本信息                </a>
+            </li>
+                        <li class="li-menu-3">
+                <a  href="/probablystolen/Api.php" class="menu-title-1"
+                                    >
+                    API文档                </a>
+            </li>
+            </ul>                                </li>
+                                                            <li class="li-menu-2">
+                                    <a href="javascript:;" class="menu-title"
+                                                                                                                    >
+                                        功能<span class="caret nav-rotate"></span>                                    </a>
+                                    <ul class="ul-menu-3">            <li class="li-menu-3">
+                <a  href="/probablystolen/%E7%89%B9%E6%AE%8A:%E6%9B%BF%E6%8D%A2%E6%96%87%E6%9C%AC" class="menu-title-1"
+                                    >
+                    替换文本                </a>
+            </li>
+                        <li class="li-menu-3">
+                <a  href="/probablystolen/%E7%89%B9%E6%AE%8A:%E9%87%8D%E5%A4%8D%E6%96%87%E4%BB%B6%E5%88%97%E8%A1%A8" class="menu-title-1"
+                                    >
+                    重复文件列表                </a>
+            </li>
+                        <li class="li-menu-3">
+                <a  href="/probablystolen/%E7%89%B9%E6%AE%8A:%E5%8F%8C%E9%87%8D%E9%87%8D%E5%AE%9A%E5%90%91" class="menu-title-1"
+                                    >
+                    双重重定向                </a>
+            </li>
+                        <li class="li-menu-3">
+                <a  href="/probablystolen/%E7%89%B9%E6%AE%8A:%E9%9C%80%E8%A6%81%E7%9A%84%E6%96%87%E4%BB%B6" class="menu-title-1"
+                                    >
+                    需要的文件                </a>
+            </li>
+                        <li class="li-menu-3">
+                <a  href="/probablystolen/%E7%89%B9%E6%AE%8A:%E9%9C%80%E8%A6%81%E7%9A%84%E9%A1%B5%E9%9D%A2" class="menu-title-1"
+                                    >
+                    需要的页面                </a>
+            </li>
+                        <li class="li-menu-3">
+                <a  href="/probablystolen/%E7%89%B9%E6%AE%8A:%E9%9C%80%E8%A6%81%E7%9A%84%E6%A8%A1%E6%9D%BF" class="menu-title-1"
+                                    >
+                    需要的模板                </a>
+            </li>
+                        <li class="li-menu-3">
+                <a  href="/probablystolen/%E7%89%B9%E6%AE%8A:%E9%9A%8F%E6%9C%BA" class="menu-title-1"
+                                    >
+                    跳转随机页面                </a>
+            </li>
+            </ul>                                </li>
+                                                            <li class="li-menu-2">
+                                    <a href="javascript:;" class="menu-title"
+                                                                                                                    >
+                                        配置<span class="caret nav-rotate"></span>                                    </a>
+                                    <ul class="ul-menu-3">            <li class="li-menu-3">
+                <a  href="/probablystolen/MediaWiki:Sidebar" class="menu-title-1"
+                                    >
+                    配置菜单栏<!-- 即本页面 -->                </a>
+            </li>
+                        <li class="li-menu-3">
+                <a  href="/probablystolen/MediaWiki:Common.css" class="menu-title-1"
+                                    >
+                    配置全局CSS<!-- 配置WIKI整体样式 -->                </a>
+            </li>
+                        <li class="li-menu-3">
+                <a  href="/probablystolen/MediaWiki:Common.js" class="menu-title-1"
+                                    >
+                    配置全局JS<!-- 配置WIKI整体样式/功能 -->                </a>
+            </li>
+                        <li class="li-menu-3">
+                <a  href="/probablystolen/MediaWiki:Sitenotice" class="menu-title-1"
+                                    >
+                    配置整站通告<!-- 配置WIKI导航菜单栏下方的公告 -->                </a>
+            </li>
+                        <li class="li-menu-3">
+                <a  href="/probablystolen/MediaWiki:Gadgets-definition" class="menu-title-1"
+                                    >
+                    配置小组件<!-- 小组件定义页面 -->                </a>
+            </li>
+            </ul>                                </li>
+                                                            <li class="li-menu-2">
+                                    <a href="https://wiki.biligame.com/wiki/帮助:目录" class="menu-title"
+                                                                                                                    >
+                                        编辑帮助<!-- 更详细的编辑教程，以及各种额外功能 -->                                    </a>
+                                                                    </li>
+                                                            <li class="li-menu-2">
+                                    <a href="https://wiki.biligame.com/tools" class="menu-title"
+                                                                                                                    >
+                                        社区文档                                    </a>
+                                                                    </li>
+                                                            <li class="li-menu-2">
+                                    <a href="https://wiki.biligame.com/wiki" class="menu-title"
+                                                                                                                    >
+                                        BWIKI首页                                    </a>
+                                                                    </li>
+                                                        </ul>
+                                            </li>
+                                <li class="li-menu-1">
+                    <a href="javascript:;" class="menu-title"
+                                            >
+                        一级目录                        <span class="caret nav-rotate"></span>
+                    </a>
+                                                    <ul class="ul-menu-2 clearfix">
+                                                            <li class="li-menu-2">
+                                    <a href="javascript:;" class="menu-title"
+                                                                                                                    >
+                                        二级目录无链接<span class="caret nav-rotate"></span>                                    </a>
+                                    <ul class="ul-menu-3">            <li class="li-menu-3">
+                <a  href="/probablystolen/%E4%B8%89%E7%BA%A7%E7%9B%AE%E5%BD%95%E5%86%85%E5%AE%B9" class="menu-title-1"
+                                    >
+                    三级目录                </a>
+            </li>
+            </ul>                                </li>
+                                                            <li class="li-menu-2">
+                                    <a href="/probablystolen/%E4%BA%8C%E7%BA%A7%E7%9B%AE%E5%BD%95%E5%86%85%E5%AE%B9" class="menu-title"
+                                                                                                                    >
+                                        二级目录                                    </a>
+                                                                    </li>
+                                                        </ul>
+                                            </li>
+                </ul>            </div>
+        </div>
+
+
+        
+    <div id="content" class="container mw-body" role="main">
+        <a id="top"></a>
+        <div id="siteNotice" class="mw-body-content"><div id="localNotice" lang="zh-Hans-CN" dir="ltr"><div class="ps-site">
+<div class="ps-site&#95;_mast">
+<div class="ps-site&#95;_brand">
+<div class="ps-site&#95;_emblem"><a href="/probablystolen/%E9%A6%96%E9%A1%B5" title="首页"><img alt="深空当铺：可能是偷的" src="https://patchwiki.biligame.com/images/probablystolen/thumb/5/5d/15zxzat526wiqwnszjitnuhkfcr902h.jpg/160px-%E7%AB%99%E7%82%B9%E5%A4%B4%E5%9B%BE.jpg" decoding="async" loading="lazy" width="160" height="75" srcset="https://patchwiki.biligame.com/images/probablystolen/thumb/5/5d/15zxzat526wiqwnszjitnuhkfcr902h.jpg/240px-%E7%AB%99%E7%82%B9%E5%A4%B4%E5%9B%BE.jpg 1.5x, https://patchwiki.biligame.com/images/probablystolen/thumb/5/5d/15zxzat526wiqwnszjitnuhkfcr902h.jpg/320px-%E7%AB%99%E7%82%B9%E5%A4%B4%E5%9B%BE.jpg 2x" data-file-width="460" data-file-height="215" /></a></div>
+<div class="ps-site&#95;_sitename"><span class="ps-site&#95;_name">深空当铺：可能是偷的</span><span class="ps-site&#95;_subname">Probably Stolen</span></div>
+</div>
+<div class="ps-site&#95;_notice plainlinks">本WIKI为非官方WIKI，编辑权限开放，欢迎收藏起来防止迷路，也希望有爱的小伙伴加入本wiki交流群1130260172参与交流和编辑！<br /><span class="ps-site&#95;_pc">规范转载需注明来源链接，感谢您的理解与配合。<br />自动授权协议：<a rel="nofollow" class="external text" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans">CC BY-NC-SA 4.0</a></span>
+</div>
+</div>
+<div class="ps-site&#95;_nav">
+<div class="ps-site&#95;_links"><a href="/probablystolen/%E9%A6%96%E9%A1%B5" title="首页">首页</a><a href="/probablystolen/%E6%96%B0%E6%B8%B8%E6%88%8F" title="新游戏">开局选项</a><a href="/probablystolen/NPC" title="NPC">NPC</a><a href="/probablystolen/%E7%89%B9%E6%80%A7" title="特性">特性</a><a href="/probablystolen/%E4%BA%8B%E4%BB%B6" title="事件">事件</a> <a href="/probablystolen/%E5%89%A7%E6%83%85" class="mw-redirect" title="剧情">剧情</a> <a href="/probablystolen/%E7%89%A9%E5%93%81" title="物品">物品</a><a href="/probablystolen/%E6%9C%BA%E5%99%A8" title="机器">机器</a><a href="/probablystolen/%E6%B4%BE%E7%B3%BB" title="派系">派系</a><a href="/probablystolen/%E6%B8%B8%E6%88%8F%E6%89%8B%E5%86%8C" title="游戏手册">游戏手册</a><a href="/probablystolen/%E9%A1%BE%E5%AE%A2%E6%9C%BA%E5%88%B6" title="顾客机制">顾客机制</a><a href="/probablystolen/%E5%9C%B0%E4%B8%8B%E4%BA%A4%E6%98%93" title="地下交易">地下交易</a><a href="/probablystolen/%E6%88%90%E5%B0%B1" title="成就">成就</a><a href="/probablystolen/%E7%A3%81%E5%B8%A6%E9%89%B4%E8%B5%8F" title="磁带鉴赏">磁带鉴赏</a><a href="/probablystolen/%E5%BD%A9%E8%9B%8B%E4%B8%8ENeta" title="彩蛋与Neta">彩蛋</a><a href="/probablystolen/%E6%B7%B1%E7%A9%BA%E5%BD%93%E9%93%BA:Wiki%E5%B7%A5%E4%BD%9C%E4%BA%BA%E5%91%98" title="深空当铺:Wiki工作人员">Wiki工作人员</a><a href="/probablystolen/%E6%B7%B1%E7%A9%BA%E5%BD%93%E9%93%BA:Wiki%E7%BC%96%E5%86%99%E6%95%99%E7%A8%8B" title="深空当铺:Wiki编写教程">Wiki编写教程</a>
+<form class="ps-site__search" action="https://wiki.biligame.com/probablystolen/index.php" method="get" role="search">
+  <input type="hidden" name="title"    value="特殊:搜索">
+  <input type="hidden" name="profile"  value="all">
+  <input type="hidden" name="fulltext" value="1">
+  <input class="search-input" type="search" name="search" placeholder="搜索本 Wiki" aria-label="搜索本站" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search">
+  <button type="submit" class="search-icon" aria-label="搜索">搜索</button>
+</form> </div>
+</div>
+<div style="display:none" data-version="261019-03"><script>
+// JS加载异常修复脚本
+
+// 临时修复前端api方法获取用户uid异常导致api报错问题，该错误码为 assertnameduserfailed
+RLCONF.wgUserName = (document.cookie.match(/DedeUserID=([^;]+)/) || [])[1] || ""; 
+if(window.mw && window.mw.config) mw.config.values.wgUserName = RLCONF.wgUserName; 
+
+console.log("widget:Bugfix 250107.1版载入")
+</script>
+<script src="https://wiki.biligame.com/tools/index.php?title=MediaWiki:Jquery.js&action=raw&ctype=text/javascript"></script>
+<script>
+(function () { /* 始终使用最新的全站 CSS，仅针对指定用户组 */
+    'use strict';
+    /* 暂时全部启用方面不登录的访问调试
+    if (!['bureaucrat', 'interface-admin', 'sysop'].some(function (group) {
+        return RLCONF.wgUserGroups.indexOf(group) !== -1;
+    })) return;
+    */
+    var oldLink = document.querySelector('link[rel="stylesheet"][href*="site.styles"]');
+    if (!oldLink) { console.warn('未找到 site.styles 样式链接'); return; }
+
+    var token = Date.now() + '-' + Math.random().toString(36).slice(2);
+    var url = new URL(oldLink.href), newLink = oldLink.cloneNode(false);
+    url.searchParams.set('r', token);
+    newLink.removeAttribute('id'); newLink.removeAttribute('disabled'); newLink.disabled = false;
+
+    // 成功后移除旧样式，失败则保留旧样式。
+    newLink.onload = function () {
+        if (oldLink.parentNode) oldLink.parentNode.removeChild(oldLink);
+        console.log('site.styles 已刷新缓存（r=' + token + '）');
+    };
+    newLink.onerror = function () {
+        if (newLink.parentNode) newLink.parentNode.removeChild(newLink);
+        console.error('site.styles 刷新失败，保留原样式');
+    };
+    newLink.href = url.href;
+    oldLink.parentNode.insertBefore(newLink, oldLink.nextSibling);
+}());
+</script></div></div></div>
+            <div class="top-news">
+            <span class="news-logo"></span>
+            <span class="news-title">全站通知：</span>
+            <span class="news-cont"></span>
+            <i class="news-right"></i>
+        </div></div>
+        <div class="mw-indicators">
+</div>
+
+        <div id="headBox">
+        <h1 id="firstHeading" class="firstHeading" lang="zh-Hans-CN">动物脂肪<span id="location"></span></h1>
+        <div id="firstHeadingTools" class="firstHeadingTools"><div id="p-cactions" role="navigation" class="vectorMenu visible-md-block visible-lg-block" aria-labelledby="p-cactions-label"><h3 id="p-cactions-label"><span>WIKI功能</span><span class="glyphicon glyphicon-menu-down"></span></h3><ul class="menu"><li id="ca-view" class="selected mw-list-item"><a href="/probablystolen/%E5%8A%A8%E7%89%A9%E8%84%82%E8%82%AA">阅读</a></li><li id="ca-viewsource" class="mw-list-item"><a href="javascript:;" onclick="UserStatus.quickLogin(function(info) {top.location.href=&#039;/probablystolen/%E5%8A%A8%E7%89%A9%E8%84%82%E8%82%AA?biliLogin=1&#039;;console.log(info); })" title="本页面受到保护。&#10;您可以查看其源代码[e]" accesskey="e">查看源代码</a></li><li id="ca-history" class="mw-list-item"><a href="/probablystolen/index.php?title=%E5%8A%A8%E7%89%A9%E8%84%82%E8%82%AA&amp;action=history" title="本页面过去的版本[h]" accesskey="h">查看历史</a></li><li id="t-smwbrowselink" class="mw-list-item"><a href="/probablystolen/%E7%89%B9%E6%AE%8A:%E6%B5%8F%E8%A7%88/:%E5%8A%A8%E7%89%A9%E8%84%82%E8%82%AA" rel="search">浏览属性</a></li><li class="mw-list-item"><a href="/probablystolen/%E7%89%B9%E6%AE%8A:%E8%B4%A1%E7%8C%AE%E8%80%85/%E5%8A%A8%E7%89%A9%E8%84%82%E8%82%AA">页面贡献者</a></li></ul></div><div class="user-btn">
+                  <div class="user-btn-left">
+                  <span class="reset">
+                  <i></i>
+                  <span class="left-title-reset">刷</span>
+                  </span>
+                     <span class="history">
+                               <i></i>
+                               <span class="left-title-history">历</span>
+                            </span>
+                  </div>
+                    <div class="user-btn-right">
+                      <span class="remarkWiki">
+                        <i></i>
+                        <span class="right-title">编</span>
+                      </span>
+                    </div>
+                </div><div class="serve-msg"><p><span></span>阅读</p>&nbsp;&nbsp;&nbsp;&nbsp;<p><span>2026-11-22</span>更新</p>&nbsp;&nbsp;&nbsp;&nbsp;<p><span class="serve-name">最新编辑:</span><span class="serve-cont">SrCrO4</span></p></div><div class="pc-serve-msg"><p>阅读：<span></span></p>&nbsp;&nbsp;<p>更新日期：<span>2026-11-22</span></p>&nbsp;&nbsp;<p><span class="serve-name">最新编辑：</span><span class="serve-cont">SrCrO4</span></p></div></div>
+        </div>
+        
+        <div id="bodyContent" class="mw-body-content">
+            <div id="siteSub" class="noprint">来自深空当铺WIKI_BWIKI_哔哩哔哩</div>
+            <div id="contentSub"></div>
+            
+            
+            <div id="jump-to-nav"></div>
+            <a class="mw-jump-link" href="#mw-head">跳到导航</a>
+            <a class="mw-jump-link" href="#p-search">跳到搜索</a>
+                        <div class="wiki-componment-rank" id="biliContributors">
+                   
+                <input id="bili_contributor_num" type="hidden" value="1">
+                <a class="rank-title" href="/probablystolen/%E7%89%B9%E6%AE%8A:%E8%B4%A1%E7%8C%AE%E8%80%85/%E5%8A%A8%E7%89%A9%E8%84%82%E8%82%AA">页面贡献者 :</a>
+                <div class="rank-top3">
+                            <div class="rank-item-wrap">
+            <div class="rank-item">
+                <a
+                    target="_blank"
+                    href="//space.bilibili.com/2636298/"
+                    class="image-wrap"
+                >
+                    <div  alt="" style="
+                            background: url(https://i0.hdslb.com/bfs/face/914501bd79f2f0381b175591e0a161cb018302a3.jpg@64w_64h.jpg);
+                            "></div >
+                </a>
+                <div class="rank-item-detail-wrap">
+                    <div class="rank-item-detail">
+                        <div class="detail-pic ">
+                            <div  alt="" style="
+                                    background: url(https://i0.hdslb.com/bfs/face/914501bd79f2f0381b175591e0a161cb018302a3.jpg@64w_64h.jpg);
+                                    "></div>
+                        </div>
+                        <div class="detail-des">
+                            <div class="des-name">SrCrO4</div>
+                            <div class="des-content"></div>
+                        </div>
+                        <div class="detail-follow detail-follow-normal" isfollow="0"
+                             fid="2636298">+关注
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+                        </div>
+                            </div>
+            
+            <div id="mw-content-text" class="mw-body-content mw-content-ltr" lang="zh-Hans-CN" dir="ltr"><div class="mw-parser-output"><div class="todo-notice"><div class="todo-notice&#95;_icon hidden-xs"><span class="glyphicon glyphicon-wrench"></span></div><div class="todo-notice&#95;_body"><div class="todo-notice&#95;_head"><span class="todo-notice&#95;_tag">UNDER CONSTRUCTION</span><b>缺少内容</b></div><div class="todo-notice&#95;_text">本Wiki由与你一样的用户共同编写，请帮助我们完善内容。</div><span class="todo-notice&#95;_btn plainlinks"><a rel="nofollow" class="external text" href="https://wiki.biligame.com/probablystolen/index.php?title=%E5%8A%A8%E7%89%A9%E8%84%82%E8%82%AA&amp;action=edit">开始编辑 ↗</a></span></div></div>
+<div id="breadcrumbs" style="padding-bottom: 10px;"> <a href="/probablystolen/%E9%A6%96%E9%A1%B5" title="首页">首页</a> &gt; <a href="/probablystolen/%E7%89%A9%E5%93%81" title="物品">物品</a>&#160;&gt;&#160;动物脂肪</div>
+<table class="ps-infobox ps-infobox--pixel"><caption><span class="ps-infobox&#95;_title">动物脂肪</span></caption><tbody><tr><td colspan="2" class="ps-infobox&#95;_image"><img alt="动物脂肪" src="https://patchwiki.biligame.com/images/probablystolen/e/e6/ds7mgr0o1kj0lmpnvmqqj31gt6evjt0.png" decoding="async" loading="lazy" width="96" height="96" data-file-width="32" data-file-height="32" /></td></tr><tr><td colspan="2" class="ps-infobox&#95;_intro">一磅板油。价格低廉，通常用于熬制成动物油或给肉汤增添风味。</td></tr><tr><th scope="row">标签</th><td><a href="/probablystolen/%E5%88%86%E7%B1%BB:%E9%A3%9F%E7%89%A9" title="分类:食物">食物</a></td></tr><tr><th scope="row">基础价值</th><td>40</td></tr><tr><th scope="row">热量</th><td>1250 千卡（肉类）</td></tr><tr><th scope="row">适用版本</th><td>正式版</td></tr><tr><th scope="row">物品ID</th><td><code>fat_meat</code></td></tr></tbody></table><div class="ps-navbox-auto" style="display:none"><div class="ps-navbox mw-collapsible"><div class="ps-navbox&#95;_title mw-collapsible-toggle" style="background-color: #5e4235;color: #f3e6da;"><a href="/probablystolen/%E7%89%A9%E5%93%81" title="物品">物品</a><span class="ps-navbox&#95;_toggle"><span class="ps-navbox&#95;_hide">[折叠]</span><span class="ps-navbox&#95;_show">[展开]</span></span></div><div class="ps-navbox&#95;_content mw-collapsible-content"><div class="ps-navbox&#95;_body"><div class="ps-navbox&#95;_rows"><div class="ps-navbox&#95;_row"><div class="ps-navbox&#95;_list">
+<div class="ps-navbox ps-navbox--child"><div class="ps-navbox&#95;_title" style="background-color: #3d3445;color: #e0a27a;"><a href="/probablystolen/%E7%89%A9%E5%93%81#食物与水" title="物品">食物与水</a></div><div class="ps-navbox&#95;_content"><div class="ps-navbox&#95;_body"><div class="ps-navbox&#95;_rows"><div class="ps-navbox&#95;_row"><div class="ps-navbox&#95;_group" style="">食品</div><div class="ps-navbox&#95;_list">
+<ul><li><a href="/probablystolen/%E2%80%9C%E6%B3%A5%E7%82%AD%E2%80%9D%E5%90%88%E6%88%90%E8%82%89" title="“泥炭”合成肉">“泥炭”合成肉</a></li>
+<li><a href="/probablystolen/%E4%BB%A3%E7%B3%96%E6%9E%9C%E6%B1%81" title="代糖果汁">代糖果汁</a></li>
+<li><a class="mw-selflink selflink">动物脂肪</a></li>
+<li><a href="/probablystolen/%E7%B9%81%E6%98%9F%E6%9E%9C%E7%B3%8A" title="繁星果糊">繁星果糊</a></li>
+<li><a href="/probablystolen/%E5%90%88%E6%88%90%E5%A5%B6%E9%85%AA" title="合成奶酪">合成奶酪</a></li>
+<li><a href="/probablystolen/%E8%BE%A3%E9%85%B1" title="辣酱">辣酱</a></li>
+<li><a href="/probablystolen/%E7%BD%97%E9%9D%9E%E9%B1%BC%E5%8D%B5" title="罗非鱼卵">罗非鱼卵</a></li>
+<li><a href="/probablystolen/%E9%B3%97%E9%B1%BC%E8%82%89%E7%89%87" title="鳗鱼肉片">鳗鱼肉片</a></li>
+<li><a href="/probablystolen/%E9%B3%97%E9%B1%BC%E8%82%89%E7%89%87%EF%BC%88%E5%B0%8F%EF%BC%89" title="鳗鱼肉片（小）">鳗鱼肉片（小）</a></li>
+<li><a href="/probablystolen/%E7%94%9F%E8%82%89%EF%BC%88%E6%A0%87%E5%87%86%EF%BC%89" title="生肉（标准）">生肉（标准）</a></li>
+<li><a href="/probablystolen/%E7%94%9F%E8%82%89%EF%BC%88%E5%B0%8F%EF%BC%89" title="生肉（小）">生肉（小）</a></li>
+<li><a href="/probablystolen/%E9%A3%9F%E7%94%A8%E5%B8%BD%E8%8F%87" title="食用帽菇">食用帽菇</a></li>
+<li><a href="/probablystolen/%E9%80%9F%E9%A3%9F%E6%8B%89%E9%9D%A2" title="速食拉面">速食拉面</a></li>
+<li><a href="/probablystolen/%E7%A2%B3%E9%85%B8%E4%BB%A3%E4%B9%B3" title="碳酸代乳">碳酸代乳</a></li>
+<li><a href="/probablystolen/%E5%A1%AB%E6%96%99%E8%8D%89" title="填料草">填料草</a></li>
+<li><a href="/probablystolen/%E9%B2%9F%E9%B1%BC%E5%8D%B5" title="鲟鱼卵">鲟鱼卵</a></li>
+<li><a href="/probablystolen/%E4%B8%80%E6%9D%BF%E9%9B%B6%E5%9A%BC" title="一板零嚼">一板零嚼</a></li>
+<li><a href="/probablystolen/%E4%B8%80%E5%8F%A3%E9%A3%9F%E7%89%A9" title="一口食物">一口食物</a></li>
+<li><a href="/probablystolen/%E4%B8%80%E5%B0%8F%E5%8F%A3%E9%A3%9F%E7%89%A9" title="一小口食物">一小口食物</a></li>
+<li><a href="/probablystolen/%E9%98%B4%E6%B2%9F%E7%BD%97%E9%9D%9E%E9%B1%BC%E5%8D%B5" title="阴沟罗非鱼卵">阴沟罗非鱼卵</a></li>
+<li><a href="/probablystolen/%E8%8D%A7%E5%85%89%E8%8E%93" title="荧光莓">荧光莓</a></li>
+<li><a href="/probablystolen/%E8%90%A5%E5%85%BB%E6%9E%9C" title="营养果">营养果</a></li>
+<li><a href="/probablystolen/%E9%B1%BC%E8%82%89%E7%89%87" title="鱼肉片">鱼肉片</a></li>
+<li><a href="/probablystolen/%E9%B1%BC%E8%82%89%E7%89%87%EF%BC%88%E5%A4%A7%EF%BC%89" title="鱼肉片（大）">鱼肉片（大）</a></li>
+<li><a href="/probablystolen/%E9%B1%BC%E8%82%89%E7%89%87%EF%BC%88%E6%9E%81%E5%B0%8F%EF%BC%89" title="鱼肉片（极小）">鱼肉片（极小）</a></li>
+<li><a href="/probablystolen/%E9%B1%BC%E8%82%89%E7%89%87%EF%BC%88%E5%B0%8F%EF%BC%89" title="鱼肉片（小）">鱼肉片（小）</a></li>
+<li><a href="/probablystolen/%E9%B1%BC%E5%AD%90%E9%85%B1" title="鱼子酱">鱼子酱</a></li>
+<li><a href="/probablystolen/%E6%A4%8D%E7%9A%AE%E7%BD%97%E9%9D%9E%E9%B1%BC%E5%8D%B5" title="植皮罗非鱼卵">植皮罗非鱼卵</a></li></ul>
+</div></div><div class="ps-navbox&#95;_row"><div class="ps-navbox&#95;_group" style="">零食</div><div class="ps-navbox&#95;_list">
+<ul><li><a href="/probablystolen/%E8%B4%9D%E6%B0%8F%E4%BC%98%E8%B4%A8%E9%A6%99%E8%8D%89%E5%86%B0%E6%B7%87%E6%B7%8B" title="贝氏优质香草冰淇淋">贝氏优质香草冰淇淋</a></li>
+<li><a href="/probablystolen/%E7%8C%AB%E5%92%AA%E5%B7%A7%E5%85%8B%E5%8A%9B%E6%A3%92" title="猫咪巧克力棒">猫咪巧克力棒</a></li>
+<li><a href="/probablystolen/%E8%83%BD%E9%87%8F%E9%A5%AE%E6%96%99" title="能量饮料">能量饮料</a></li>
+<li><a href="/probablystolen/%E6%B1%BD%E6%B0%B4" title="汽水">汽水</a></li>
+<li><a href="/probablystolen/%E8%BD%BB%E9%A3%9F%E8%83%BD%E9%87%8F%E6%A3%92" title="轻食能量棒">轻食能量棒</a></li></ul>
+</div></div><div class="ps-navbox&#95;_row"><div class="ps-navbox&#95;_group" style="">水</div><div class="ps-navbox&#95;_list">
+<ul><li><a href="/probablystolen/%E5%AF%86%E5%B0%81%E6%B0%B4%E9%85%8D%E7%BB%99%E5%8C%85%EF%BC%88%E6%A0%87%E5%87%86%EF%BC%89" title="密封水配给包（标准）">密封水配给包（标准）</a></li>
+<li><a href="/probablystolen/%E5%AF%86%E5%B0%81%E6%B0%B4%E9%85%8D%E7%BB%99%E5%8C%85%EF%BC%88%E5%B0%8F%EF%BC%89" title="密封水配给包（小）">密封水配给包（小）</a></li>
+<li><a href="/probablystolen/%E7%93%B6%E8%A3%85%E6%B3%89%E6%B0%B4" title="瓶装泉水">瓶装泉水</a></li>
+<li><a href="/probablystolen/%E6%B6%B2%E4%BD%93%E5%A5%BD%E8%BF%90" title="液体好运">液体好运</a></li></ul>
+</div></div></div></div></div></div>
+</div></div></div></div><div class="ps-navbox&#95;_extra ps-navbox&#95;_extra--below">
+<p><a href="/probablystolen/%E7%89%A9%E5%93%81#食物与水" title="物品">食物与水</a> · <a href="/probablystolen/%E7%89%A9%E5%93%81#日用品" title="物品">日用品</a> · <a href="/probablystolen/%E7%89%A9%E5%93%81#烟酒类" title="物品">烟酒类</a> · <a href="/probablystolen/%E7%89%A9%E5%93%81#医疗品" title="物品">医疗品</a> · <a href="/probablystolen/%E7%89%A9%E5%93%81#材料" title="物品">材料</a> · <a href="/probablystolen/%E7%89%A9%E5%93%81#工程" title="物品">工程</a> · <a href="/probablystolen/%E7%89%A9%E5%93%81#工具" title="物品">工具</a> · <a href="/probablystolen/%E7%89%A9%E5%93%81#农业" title="物品">农业</a> · <a href="/probablystolen/%E7%89%A9%E5%93%81#化学" title="物品">化学</a> · <a href="/probablystolen/%E7%89%A9%E5%93%81#武器装备" title="物品">武器装备</a> · <a href="/probablystolen/%E7%89%A9%E5%93%81#物资箱" title="物品">物资箱</a> · <a href="/probablystolen/%E7%89%A9%E5%93%81#艺术品" title="物品">艺术品</a> · <a href="/probablystolen/%E7%89%A9%E5%93%81#奢侈品" title="物品">奢侈品</a> · <a href="/probablystolen/%E7%89%A9%E5%93%81#机器" title="物品">机器</a> · <a href="/probablystolen/%E7%89%A9%E5%93%81#文档" title="物品">文档</a> · <a href="/probablystolen/%E7%89%A9%E5%93%81#其它" title="物品">其他</a>
+</p>
+</div></div></div></div>
+<h2><span id=".E8.8E.B7.E5.8F.96.E9.80.94.E5.BE.84"></span><span class="mw-headline" id="获取途径">获取途径</span></h2>
+<div class="ps-trade ps-trade--source"><table class="ps-trade&#95;_table"><tbody><tr><th>来源</th><th>说明</th><th>概率</th></tr><tr class="ps-trade&#95;_section"><th colspan="3"><span class="ps-trade&#95;_kind">NPC出售</span><span class="ps-trade&#95;_count">1 条</span><span class="ps-trade&#95;_hint">一次来访至少出现一件的概率（拾荒客、小偷等为零声望基准）</span></th></tr><tr><td><a href="/probablystolen/%E4%B8%8B%E5%B1%82%E5%8C%BA%E5%85%AC%E6%B0%91" title="下层区公民">下层区公民</a></td><td></td><td class="ps-trade&#95;_item--sure"><span class="ps-trade&#95;_chance">100%</span></td></tr></tbody></table></div>
+<!-- 
+NewPP limit report
+Cached time: 20261203075218
+Cache expiry: 3600
+Reduced expiry: true
+Complications: [vary‐revision‐sha1]
+[SMW] In‐text annotation parser time: 0 seconds
+CPU time usage: 0.996 seconds
+Real time usage: 2.353 seconds
+Preprocessor visited node count: 1217/1000000
+Post‐expand include size: 39629/2097152 bytes
+Template argument size: 5635/2097152 bytes
+Highest expansion depth: 15/40
+Expensive parser function count: 0/100
+Unstrip recursion depth: 0/20
+Unstrip post‐expand size: 0/5000000 bytes
+ExtLoops count: 0
+Lua time usage: 1.370/4 seconds
+Lua virtual size: 23040000/104857600 bytes
+Lua estimated memory usage: 0 bytes
+-->
+<!--
+Transclusion expansion time report (%,ms,calls,template)
+100.00% 2323.692      1 -total
+ 51.64% 1200.036      1 模板:物品来源
+ 46.02% 1069.425      1 模板:物品信息框
+ 21.32%  495.524      1 模板:物品导航
+  2.22%   51.533      1 模板:面包屑
+  1.89%   43.923      2 模板:导航盒
+  0.10%    2.434      1 模板:施工中
+  0.09%    2.102     57 模板:Extension_DPL
+-->
+
+<!-- Saved in parser cache with key gamecenter_wiki_probablystolen-pre_:pcache:idhash:1587-0!canonical and timestamp 20261203075215 and revision id 10498. Serialized with PHP.
+ -->
+</div></div>
+                <div class="printfooter">取自“<a dir="ltr" href="https://wiki.biligame.com/probablystolen/index.php?title=动物脂肪&amp;oldid=10498">https://wiki.biligame.com/probablystolen/index.php?title=动物脂肪&amp;oldid=10498</a>”</div>
+            <div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a href="/probablystolen/%E7%89%B9%E6%AE%8A:%E9%A1%B5%E9%9D%A2%E5%88%86%E7%B1%BB" title="特殊:页面分类">分类</a>：<ul><li><a href="/probablystolen/%E5%88%86%E7%B1%BB:%E7%89%A9%E5%93%81" title="分类:物品">物品</a></li><li><a href="/probablystolen/%E5%88%86%E7%B1%BB:%E9%A3%9F%E7%89%A9" title="分类:食物">食物</a></li></ul></div><div id="mw-hidden-catlinks" class="mw-hidden-catlinks mw-hidden-cats-hidden">隐藏分类：<ul><li><a href="/probablystolen/%E5%88%86%E7%B1%BB:Pages_using_DynamicPageList_parser_function" title="分类:Pages using DynamicPageList parser function">Pages using DynamicPageList parser function</a></li><li><a href="/probablystolen/%E5%88%86%E7%B1%BB:%E6%96%BD%E5%B7%A5%E4%B8%AD" title="分类:施工中">施工中</a></li></ul></div></div>
+            
+            <div class="visualClear"></div>
+            
+        </div>
+    </div>
+</div>
+<div class="footer-public visible-md-block visible-lg-block">
+
+    <div class="footer-box">
+        <div class="footer-logo-list">
+            <div class="footer-logo-other"></div>
+            <a href="//www.bilibili.com" class="footer-logo"></a>
+            <div class="footer-culture-logo">
+                <span><img src="//static.biligame.net/common/images/culture-logo.png" /></span>
+            </div>
+        </div>
+        <div class="footer-text">
+            <p>
+                <a class="footer-link" href="//www.biligame.com/">游戏中心</a> |
+                <a class="footer-link" href="https://account.bilibili.com/" target="_blank">帐号安全</a>
+                |
+                <a class="footer-link" href="https://account.bilibili.com/resetpwd" target="_blank">找回密码</a>
+                |
+                <a class="footer-link" href="//jiazhang.biligame.com/" target="_blank">家长监控</a>
+                | <a class="footer-link" href="//yhxy.biligame.com/" target="_blank">用户协议</a>
+            </p>
+            <p style="text-align:center;" class="p3"></p>
+            <p class="p-18">本网络游戏适合年满18岁（含）以上的玩家使用</p>
+            <p>
+                抵制不良游戏 拒绝盗版游戏 注意自我保护 谨防受骗上当 适度游戏益脑
+                沉迷游戏伤身 合理安排时间 享受健康生活
+            </p>
+            <p>
+                芜湖享游网络技术有限公司 | COPYRIGHT © 2009-2026 BILIBILI ALL
+                RIGHTS RESERVED.
+            </p>
+            <p>
+                皖网文[2023]1840-026号 | 皖B2-20180007-2 |
+                皖ICP证：皖B2-20180007
+            </p>
+            <p class="p-18"></p>
+            <p>
+                <a target="_blank" class="record"
+                   href="http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=31011002002714"><img
+                        style="vertical-align: top;width: 20px;height: 20px;"
+                        src="//static.biligame.net/common/images/record-logo.png" />
+                    沪公网安备 31011002002714 号</a>
+            </p>
+        </div>
+        <div style="clear:both;"></div>
+    </div>
+</div>
+
+<script>(RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgPageParseReport":{"smw":{"limitreport-intext-parsertime":0},"limitreport":{"cputime":"0.996","walltime":"2.353","ppvisitednodes":{"value":1217,"limit":1000000},"postexpandincludesize":{"value":39629,"limit":2097152},"templateargumentsize":{"value":5635,"limit":2097152},"expansiondepth":{"value":15,"limit":40},"expensivefunctioncount":{"value":0,"limit":100},"unstrip-depth":{"value":0,"limit":20},"unstrip-size":{"value":0,"limit":5000000},"timingprofile":["100.00% 2323.692      1 -total"," 51.64% 1200.036      1 模板:物品来源"," 46.02% 1069.425      1 模板:物品信息框"," 21.32%  495.524      1 模板:物品导航","  2.22%   51.533      1 模板:面包屑","  1.89%   43.923      2 模板:导航盒","  0.10%    2.434      1 模板:施工中","  0.09%    2.102     57 模板:Extension_DPL"]},"loops":{"limitreport-count-unlimited":[0]},"scribunto":{"limitreport-timeusage":{"value":"1.370","limit":"4"},"limitreport-virtmemusage":{"value":23040000,"limit":104857600},"limitreport-estmemusage":0},"cachereport":{"timestamp":"20261203075218","ttl":3600,"transientcontent":true}}});mw.config.set({"wgBackendResponseTime":222});});</script>
+<script src="//s1.hdslb.com/bfs/seed/game-web/duang/header/header.js"></script>
+<script>window.reportConfig={sample:1,scrollTracker:false,msgObjects:'reportMsgObj'}</script>
+<script async src="//s1.hdslb.com/bfs/seed/log/report/log-reporter.js"></script>
+<script>var _hmt = _hmt || [];
+			(function() {
+			  var hm = document.createElement("script");
+			  hm.src = "https://hm.baidu.com/hm.js?cb50e488eca598646f26b3bf09b83ada";
+			  var s = document.getElementsByTagName("script")[0];
+			  s.parentNode.insertBefore(hm, s);
+			})();
+			</script>
+
+</body>
+</html>
+
+        <div id="footer" role="contentinfo">
+                            <ul id="footer-info">
+                                            <li id="footer-info-lastmod"> 此页面最后编辑于2026年11月22日 (星期日) 01:44。</li>
+                                                <li id="footer-info-0">此页面已被访问过198次。</li>
+                                        </ul>
+                            <!--                        -->            <!--                <ul id="footer-icons" class="noprint">-->
+            <!--                    -->            <!--                        <li id="footer---><!--ico">-->
+            <!--                            -->            <!--                        </li>-->
+            <!--                        -->            <!--                </ul>-->
+            <!--                -->            <div style="clear: both;"></div>
+        </div>
+        
